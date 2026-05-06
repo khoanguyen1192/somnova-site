@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Somnova</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <nav>
+    <a href="/somnova-site/" class="logo">🌙 Somnova</a>
+    <div class="nav-links">
+      <a href="/somnova-site/support">Support</a>
+      <a href="/somnova-site/privacy">Privacy</a>
+      <a href="/somnova-site/terms">Terms</a>
+    </div>
+  </nav>
+
+  <main class="page">
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: May 6, 2026</p>
+
+    <p>Somnova ("we", "our", or "us") is committed to protecting your privacy. This policy explains what data we collect, how we use it, and your rights.</p>
+
+    <h2>1. Data We Collect</h2>
+    <p><strong>By default, Somnova collects no personal data.</strong> The app is local-first — your dreams, transcripts, and interpretations are stored on your device using SwiftData and never leave it unless you explicitly enable iCloud sync.</p>
+    <ul>
+      <li><strong>Dream entries & transcripts:</strong> Stored locally on your device. Never transmitted to our servers.</li>
+      <li><strong>Voice recordings:</strong> Transcribed on-device using Apple's Speech framework. Audio is not stored or sent anywhere.</li>
+      <li><strong>Apple ID (optional):</strong> Only if you choose Sign in with Apple to enable iCloud sync. We receive only an anonymised user identifier from Apple.</li>
+      <li><strong>Crash diagnostics:</strong> Anonymous crash reports to help us fix bugs. No personal data is included.</li>
+    </ul>
+
+    <h2>2. Dream Interpretation</h2>
+    <p>When you request an AI interpretation, your dream transcript is sent to our secure Cloud Function (hosted on Firebase) which calls OpenAI's API. The transcript is used solely to generate the interpretation and is not stored on our servers or used to train AI models. We process this data under a data processing agreement with OpenAI.</p>
+
+    <h2>3. iCloud Sync (Optional)</h2>
+    <p>If you sign in with Apple, your dream data is synced via your personal iCloud account using Firebase. This data is encrypted in transit and at rest. Only you can access it — we cannot read your synced data.</p>
+
+    <h2>4. Subscriptions</h2>
+    <p>In-app purchases are processed by Apple. We use RevenueCat to manage subscription state. RevenueCat receives an anonymised App Store receipt — no payment card or billing details are shared with us. See <a href="https://www.revenuecat.com/privacy" target="_blank">RevenueCat's Privacy Policy</a> for details.</p>
+
+    <h2>5. Third-Party Services</h2>
+    <ul>
+      <li><strong>Firebase (Google):</strong> Cloud Functions for AI proxy, optional Firestore sync. <a href="https://firebase.google.com/support/privacy" target="_blank">Firebase Privacy</a></li>
+      <li><strong>OpenAI:</strong> Dream interpretation. Transcripts sent per-request, not stored. <a href="https://openai.com/policies/privacy-policy" target="_blank">OpenAI Privacy</a></li>
+      <li><strong>RevenueCat:</strong> Subscription management. <a href="https://www.revenuecat.com/privacy" target="_blank">RevenueCat Privacy</a></li>
+    </ul>
+
+    <h2>6. Data Retention</h2>
+    <p>Local data is retained until you delete the app or individual entries. If iCloud sync is enabled, data is retained until you delete your account or remove it from iCloud. We retain no personal data on our own servers.</p>
+
+    <h2>7. Your Rights</h2>
+    <ul>
+      <li><strong>Access & export:</strong> All your data is on your device and accessible at any time.</li>
+      <li><strong>Deletion:</strong> Delete individual dreams in-app, or delete the app to remove all local data. To remove iCloud data, delete via your iCloud settings.</li>
+      <li><strong>GDPR / CCPA:</strong> If you are in the EU or California and have additional requests, contact us at the address below.</li>
+    </ul>
+
+    <h2>8. Children's Privacy</h2>
+    <p>Somnova is not directed at children under 13. We do not knowingly collect data from children under 13. If you believe a child has provided us with personal information, please contact us and we will delete it.</p>
+
+    <h2>9. Changes to This Policy</h2>
+    <p>We may update this policy from time to time. We will notify you of significant changes through an in-app notice. Continued use of the app after changes constitutes acceptance of the updated policy.</p>
+
+    <h2>10. Contact</h2>
+    <p>Questions about this policy? Email us at <a href="mailto:support@somnova.app">support@somnova.app</a></p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Somnova. All rights reserved.</p>
+    <div class="footer-links">
+      <a href="/somnova-site/privacy">Privacy Policy</a>
+      <a href="/somnova-site/terms">Terms of Service</a>
+      <a href="/somnova-site/support">Support</a>
+    </div>
+  </footer>
+</body>
+</html>
